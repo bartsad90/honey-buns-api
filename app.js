@@ -21,7 +21,7 @@ dns.setServers(['8.8.8.8',])
 // middleware
 const userRouter = require('./routes/userRoutes')
 // const authRouter = require('./routes/authRoutes')
-// const productRouter = require('./routes/productRoutes')
+const productRouter = require('./routes/productRoutes')
 // const reviewRouter = require('./routes/reviewRoutes')
 // const orderRouter = require('./routes/orderRoutes')
 const notFound = require('./middleware/not-found')
@@ -62,7 +62,7 @@ app.get('/api/v1', (req, res) => {
 // routers
 // app.use('/api/v1/auth', authRouter)
 app.use('/api/v1/users', userRouter)
-// app.use('/api/v1/products', productRouter)
+app.use('/api/v1/products', productRouter)
 // app.use('/api/v1/reviews', reviewRouter)
 // app.use('/api/v1/orders', orderRouter)
 
