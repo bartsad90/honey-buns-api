@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Organic Almond Butter",
+    "price": 12.99,
+    "allergens": ["nuts"],
+    "weight": "500g",
+    "quantityInStock": 120,
+    "maxPerOrder": 3,
+    "timesBought": 45,
+    "timesLiked": 30,
+    "image": "https://example.com/images/almond-butter.jpg"
+  },
+  {
+    "name": "Gluten-Free Bread",
+    "price": 4.5,
+    "weight": "400g",
+    "quantityInStock": 60,
+    "maxPerOrder": 2,
+    "timesBought": 120,
+    "timesLiked": 80,
+    "image": "https://example.com/images/gluten-free-bread.jpg",
+  }
+]
